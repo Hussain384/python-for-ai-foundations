@@ -1,0 +1,5 @@
+Machine learning is the study of programs that improve with experience. A model learns patterns from data, and then it makes predictions about new data it has never seen.
+
+Training a model is a loop. The model makes a prediction, a loss function measures the mistake, and an optimizer adjusts the weights to reduce that mistake. Repeat this loop thousands of times, and the model slowly gets better!
+
+Is it magic? No. It is arithmetic on large arrays of numbers, repeated very quickly.

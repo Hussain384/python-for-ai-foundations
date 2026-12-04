@@ -1,0 +1,8 @@
+# CPU build of PyTorch (for a GPU build see https://pytorch.org/get-started/locally/):
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+numpy
+# optional: only for the --plot option
+matplotlib
+# only to run the tests
+pytest
